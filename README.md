@@ -55,8 +55,6 @@ and [Asvayuk E-commerce](https://sktdesign.vercel.app/work/asvayuk-ecommerce.htm
 
 ## Activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=SandeepKumarThakur1&amp;area=true&amp;hide_border=true&amp;custom_title=Contributions&amp;line=E21E34&amp;area_color=E21E34&amp;bg_color=0d1117&amp;color=F0F3F6&amp;point=F0F3F6"><img src="https://github-readme-activity-graph.vercel.app/graph?username=SandeepKumarThakur1&amp;area=true&amp;hide_border=true&amp;custom_title=Contributions&amp;line=E21E34&amp;area_color=E21E34&amp;bg_color=ffffff&amp;color=0B0B0C&amp;point=0B0B0C" width="100%" alt="Sandeep's GitHub contribution graph"></picture>
-
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SandeepKumarThakur1&amp;hide_border=true&amp;ring=E21E34&amp;fire=E21E34&amp;currStreakLabel=E21E34&amp;background=0d1117&amp;currStreakNum=F0F3F6&amp;sideNums=F0F3F6&amp;sideLabels=F0F3F6&amp;dates=9198A1&amp;stroke=3D444D"><img src="https://streak-stats.demolab.com?user=SandeepKumarThakur1&amp;hide_border=true&amp;ring=E21E34&amp;fire=E21E34&amp;currStreakLabel=E21E34&amp;background=ffffff&amp;currStreakNum=0B0B0C&amp;sideNums=0B0B0C&amp;sideLabels=0B0B0C&amp;dates=59636E&amp;stroke=D1D9E0" alt="Sandeep's GitHub streak"></picture></p>
 
 <br>
